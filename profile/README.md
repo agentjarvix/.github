@@ -1,0 +1,54 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./jarvix-logo-dark.svg">
+    <img src="./jarvix-logo-light.svg" alt="Jarvix" height="56">
+  </picture>
+</p>
+
+### The agent runtime for conversations with people
+
+Your app sends an objective. Jarvix talks to whoever it takes, on **WhatsApp, Telegram, Microsoft Teams, Slack and
+Discord**, follows up, negotiates, asks for your OK before it commits, and returns the result to your webhook with
+the evidence.
+
+**[agentjarvix.com](https://agentjarvix.com/en/)** · [Português](https://agentjarvix.com/pt/) ·
+[Español](https://agentjarvix.com/es/) · Early access: [contato@agentjarvix.com](mailto:contato@agentjarvix.com)
+
+---
+
+#### How you connect
+
+| | |
+|---|---|
+| **REST API + webhooks** | Send an objective, get signed events back (`WORK_CLOSED`, with outcome and evidence). |
+| **MCP** | Let your coding agent or AI app hand conversations to Jarvix as a tool. |
+| **A2A** | Agent-to-agent: your agent delegates the human side of the job. |
+
+Multi-tenant from day one: mandates, approvals, memory per person and group, one agent per app.
+
+#### Hosted or self-hosted
+
+- **Hosted:** no servers, no API keys, AI included. You pay for what you use.
+- **Docker image:** free to use, also in products with paying customers. Bring your own model keys.
+
+#### Open pieces
+
+| Project | What it is | Status |
+|---|---|---|
+| **Jarvix SDK** | Contracts and types to integrate and to write capabilities. | Opening soon |
+| **Jarvix Capabilities** | Ways of dealing with people (follow-up, negotiation, interview, human handover…) that each agent turns on and off. Write one with a good prompt. | Opening soon |
+| **Jarvix Services** | Ready-made MCP services: cities, providers, reminders, finances. Work with any agent. | Opening soon |
+| **[rich-reply](https://github.com/digows/rich-reply)** | Turns tables, charts and status cards into images for AI agents and chatbots on any chat channel. | Available |
+
+Want to build a capability or an MCP service when they open? Watch this organization, or write to
+[contato@agentjarvix.com](mailto:contato@agentjarvix.com).
+
+#### Built with Jarvix
+
+**Jarvix Assistant**: a personal assistant on WhatsApp that solves everyday problems, keeps reminders and tracks
+expenses.
+
+---
+
+<sub>AI agent for WhatsApp · agent runtime · MCP · A2A · webhooks · multi-tenant AI agent · open source agent
+capabilities · MCP services · agente de IA para WhatsApp · agente de IA para empresas</sub>
