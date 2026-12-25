@@ -12,7 +12,7 @@ Discord**, follows up, negotiates, asks for your OK before it commits, and retur
 the evidence.
 
 **[agentjarvix.com](https://agentjarvix.com/en/)** · [Português](https://agentjarvix.com/pt/) ·
-[Español](https://agentjarvix.com/es/) · Early access: [contato@agentjarvix.com](mailto:contato@agentjarvix.com)
+[Español](https://agentjarvix.com/es/) · Early access: [contact@agentjarvix.com](mailto:contact@agentjarvix.com)
 
 ---
 
@@ -41,7 +41,7 @@ Multi-tenant from day one: mandates, approvals, memory per person and group, one
 | **[rich-reply](https://github.com/digows/rich-reply)** | Turns tables, charts and status cards into images for AI agents and chatbots on any chat channel. | Available |
 
 Want to build a capability or an MCP service when they open? Watch this organization, or write to
-[contato@agentjarvix.com](mailto:contato@agentjarvix.com).
+[contact@agentjarvix.com](mailto:contact@agentjarvix.com).
 
 #### Built with Jarvix
 
