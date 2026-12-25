@@ -29,7 +29,7 @@ Multi-tenant from day one: mandates, approvals, memory per person and group, one
 #### Hosted or self-hosted
 
 - **Hosted:** no servers, no API keys, AI included. You pay for what you use.
-- **Docker image:** free to use, also in products with paying customers. Bring your own model keys.
+- **Docker image (coming soon):** free to use, also in products with paying customers. Bring your own model keys.
 
 #### Open pieces
 
