@@ -36,7 +36,7 @@ Multi-tenant from day one: mandates, approvals, memory per person and group, one
 | Project | What it is | Status |
 |---|---|---|
 | **[Jarvix SDK](https://github.com/agentjarvix/jarvix-sdk)** | Contracts and types to integrate and to write capabilities. | Opening soon |
-| **[Jarvix Capabilities](https://github.com/agentjarvix/jarvix-capabilities)** | Ways of dealing with people (follow-up, negotiation, interview, human handover…) that each agent turns on and off. Skills on steroids: instructions plus tools, triggers, limits, approval and typed results. | Opening soon |
+| **[Jarvix Capabilities](https://github.com/agentjarvix/jarvix-capabilities)** | What the agent knows how to do: work with people (follow-up, negotiation, interview, human handover), understand the owner and their business, and act in the real world (browser, calls, email, calendar, payments). Each agent turns them on and off. Skills on steroids: instructions plus tools, triggers, limits, approval and typed results. | Opening soon |
 | **[Jarvix Services](https://github.com/agentjarvix/jarvix-services)** | Ready-made MCP services: cities, providers, reminders, finances. Work with any agent. | Opening soon |
 
 Want to build a capability or an MCP service when they open? Watch this organization, or write to
