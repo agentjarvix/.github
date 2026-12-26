@@ -14,7 +14,8 @@ the evidence.
 **[agentjarvix.com](https://agentjarvix.com/en/)** · [For devs](https://agentjarvix.com/en/developers/) ·
 [Docs](https://agentjarvix.com/en/docs/) · [Capabilities](https://agentjarvix.com/en/capabilities/) ·
 [Services](https://agentjarvix.com/en/services/) · [Português](https://agentjarvix.com/pt/) ·
-[Español](https://agentjarvix.com/es/) · [contact@agentjarvix.com](mailto:contact@agentjarvix.com)
+[Español](https://agentjarvix.com/es/) · [LinkedIn](https://www.linkedin.com/company/agentjarvix/) ·
+[contact@agentjarvix.com](mailto:contact@agentjarvix.com)
 
 For AI agents and coding agents: [llms.txt](https://agentjarvix.com/llms.txt) ·
 [llms-full.txt](https://agentjarvix.com/llms-full.txt) · every page also has a Markdown version.
