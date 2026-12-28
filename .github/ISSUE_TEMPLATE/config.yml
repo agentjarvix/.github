@@ -1,0 +1,20 @@
+# Default for every agentjarvix repository that has no issue templates of its own.
+# Issues for all of Jarvix live in agentjarvix/community. Security reports stay private in each repository:
+# GitHub adds its own "Report a vulnerability" link here when private vulnerability reporting is on.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a bug
+    url: https://github.com/agentjarvix/community/issues/new?template=bug-report.yml
+    about: Something doesn't work as documented, in this repository or anywhere in Jarvix. All bugs go to agentjarvix/community.
+  - name: Request something your app needs
+    url: https://github.com/agentjarvix/community/issues/new?template=app-request.yml
+    about: A concrete need from an app built on Jarvix.
+  - name: Share an idea
+    url: https://github.com/agentjarvix/community/discussions/categories/ideas
+    about: An open idea starts in Discussions, where people can add context and vote.
+  - name: Ask a question
+    url: https://github.com/agentjarvix/community/discussions/categories/q-a
+    about: Ask how something works or how to build something with Jarvix.
+  - name: Read the docs
+    url: https://agentjarvix.com/en/docs/
+    about: Guides and references in English, Portuguese and Spanish.
