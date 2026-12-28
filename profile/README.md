@@ -17,6 +17,9 @@ the evidence.
 [Español](https://agentjarvix.com/es/) · [LinkedIn](https://www.linkedin.com/company/agentjarvix/) ·
 [contact@agentjarvix.com](mailto:contact@agentjarvix.com)
 
+**[Get access →](https://agentjarvix.com/en/#acesso)** · Ideas, requests, bugs and Q&A:
+**[agentjarvix/community](https://github.com/agentjarvix/community)**
+
 For AI agents and coding agents: [llms.txt](https://agentjarvix.com/llms.txt) ·
 [llms-full.txt](https://agentjarvix.com/llms-full.txt) · every page also has a Markdown version.
 
@@ -30,22 +33,23 @@ For AI agents and coding agents: [llms.txt](https://agentjarvix.com/llms.txt) ·
 | **MCP** | Let your coding agent or AI app hand conversations to Jarvix as a tool. |
 | **A2A** | Agent-to-agent: your agent delegates the human side of the job. |
 
-Multi-tenant from day one: mandates, approvals, memory per person and group, one agent per app.
+Multi-tenant from day one: mandates, approvals, memory per person and group, one agent per app. Through the API, your
+app manages its customers (tenants), their people and groups, and the work.
 
 #### Hosted
 
-No servers, no API keys, AI included. You pay for what you use. Devs who prefer to run it themselves can use the
-Docker image ([docs](https://agentjarvix.com/en/docs/)).
+No servers and no AI provider keys: the AI is included. You pay for what you use.
 
 #### Open pieces
 
 | Project | What it is | Status |
 |---|---|---|
-| **[Jarvix SDK](https://github.com/agentjarvix/jarvix-sdk)** | Contracts and types to integrate and to write capabilities. | Opening soon |
-| **[Jarvix Capabilities](https://github.com/agentjarvix/jarvix-capabilities)** ([catalog](https://agentjarvix.com/en/capabilities/)) | What the agent knows how to do: work with people (follow-up, negotiation, interview, human handover), understand the owner and their business, and act in the real world (browser, calls, email, calendar, payments). Each agent turns them on and off. Skills on steroids: instructions plus tools, triggers, limits, approval and typed results. | Opening soon |
-| **[Jarvix Services](https://github.com/agentjarvix/jarvix-services)** ([catalog](https://agentjarvix.com/en/services/)) | Ready-made MCP services: cities, providers, reminders, finances. Work with any agent. | Opening soon |
+| **[Jarvix SDK](https://agentjarvix.com/en/developers/)** | Contracts and types to integrate and to write capabilities. | Private |
+| **[Jarvix Capabilities](https://agentjarvix.com/en/capabilities/)** | What the agent knows how to do: work with people (follow-up, negotiation, interview, human handover), understand the owner and their business, and act in the real world (computer, calls, email, calendar, payments). Each agent turns them on and off. Skills on steroids: instructions plus tools, triggers, limits, approval and typed results. | Private |
+| **[Jarvix Services](https://agentjarvix.com/en/services/)** | Ready-made MCP services: cities, providers, reminders, finances. Work with any agent. | Private |
+| **[Jarvix Docs](https://github.com/agentjarvix/community/tree/main/docs)** | The source of the public documentation, in the community repository. | Public |
 
-Want to build a capability or an MCP service when they open? Watch this organization, or write to
+The Jarvix Runtime itself is closed source and runs hosted. Want to build a capability or an MCP service? Write to
 [contact@agentjarvix.com](mailto:contact@agentjarvix.com).
 
 #### Built with Jarvix
@@ -55,13 +59,9 @@ Want to build a capability or an MCP service when they open? Watch this organiza
 - **[Keuron](https://keuron.ai)**: alerts one physician after another when a critical finding comes up, until someone
   takes it.
 - **[Asaph](https://agentasaph.com)**: confirms on WhatsApp who's playing on Sunday and lets the others know.
-- **[Treinaldo](https://treinaldo.com)**: sends membership reminders, confirms classes and answers people who want to
+- **Treinaldo**: sends membership reminders, confirms classes and answers people who want to
   train.
 - **[Epeople](https://epeople.com.br)**: brings Jarvix to its healthcare products.
 - **[Kavor](https://agentkavor.com)**: visual workspace for coding agents; through Jarvix, the agents talk to you on
   WhatsApp.
 
----
-
-<sub>AI agent for WhatsApp · agent runtime · MCP · A2A · webhooks · multi-tenant AI agent · open source agent
-capabilities · MCP services · agente de IA para WhatsApp · agente de IA para empresas</sub>
