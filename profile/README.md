@@ -46,10 +46,12 @@ No servers and no AI provider keys: the AI is included. You pay for what you use
 |---|---|---|
 | **[Jarvix SDK](https://github.com/agentjarvix/jarvix-sdk)** | Contracts and types to integrate and to write capabilities. `npm i @agentjarvix/sdk` | Open source (Apache-2.0) |
 | **[Jarvix Capabilities](https://github.com/agentjarvix/jarvix-capabilities)** | What the agent knows how to do: work with people (follow-up, negotiation, interview, human handover), understand the owner and their business, and act in the real world (computer, calls, email, calendar, payments). Each agent turns them on and off. Skills on steroids: instructions plus tools, triggers, limits, approval and typed results. | Open source (Apache-2.0) |
-| **[Jarvix Services](https://agentjarvix.com/en/services/)** | Ready-made MCP services: cities, providers, reminders, finances. Work with any agent. | Private |
+| **[Jarvix Services](https://github.com/agentjarvix/jarvix-services)** | Ready-made MCP services: cities, providers, reminders, finances. Work with any agent. | Open source (Apache-2.0) |
 | **[Jarvix Docs](https://github.com/agentjarvix/community/tree/main/docs)** | The source of the public documentation, in the community repository. | Public |
 
-The Jarvix Runtime itself is closed source and runs hosted. Want to build a capability or an MCP service? Write to
+The Jarvix Runtime itself is closed source and runs hosted. Want to build a capability or an MCP service? Open a pull request in
+[jarvix-capabilities](https://github.com/agentjarvix/jarvix-capabilities) or
+[jarvix-services](https://github.com/agentjarvix/jarvix-services), or write to
 [contact@agentjarvix.com](mailto:contact@agentjarvix.com).
 
 #### Built with Jarvix
